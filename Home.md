@@ -1,0 +1,1 @@
+This alarm clock code allows you to set the current time and alarm time, then will keep time until the current time matches the alarm time. The match will set off a piezo speaker (if connected) and one of the Arduino Uno's built-in LEDs as the alarm. 
